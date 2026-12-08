@@ -138,7 +138,7 @@ const sicherheit = page('Sicherheit', 'p-sicherheit', `
         ${ruleCard(sign('keine-flammen', 'Keine Flammen'), 'Brandgefahr', [
             '<b>Nicht rauchen, kein offenes Feuer</b> – Staub, Funken und Dämpfe brennen.',
             '<b>Verboten:</b> Säuren, Laugen, Leinöl, Spiritus.',
-            'Nur bekannte, geeignete Produkte.'])}
+            'Nur bekannte, geeignete Produkte – <b>Mitgebrachtes wieder mitnehmen</b>.'])}
     </section>
 
     <div class="strip" style="background:var(--amber-50)"><i data-lucide="volume-2" style="color:var(--amber)"></i><span><b>Laute Arbeiten</b> nur 9–12 und 14–19 Uhr (bitte nicht an Sonn- und Feiertagen).</span></div>
@@ -149,16 +149,18 @@ const sicherheit = page('Sicherheit', 'p-sicherheit', `
             '<b>Betriebsanweisung</b> lesen – QR am Gerät.',
             'Gerät, Kabel/Akku, Werkzeug, Schutz <b>prüfen</b>.',
             'Einstellen <b>nur stromlos</b>.',
-            'Werkstück spannen, <b>Absaugung an</b>, dann Probelauf.'])}
+            'Werkstück spannen, <b>Absaugung an</b>.',
+            '<b>Gefahrenbereich</b> prüfen – <b>erst dann</b> Strom/Akku, Probelauf.'])}
         ${step(2, 'var(--amber-50)', 'var(--amber)', sign('augenschutz', 'Schutz tragen'), 'Dabei', [
             '<b>Hände raus</b> aus der Gefahrenzone, Hilfsmittel nutzen.',
             'Klemmt, raucht, funkt es? <b>Sofort sicher aus.</b>',
             'Staub oder Saugerwarnung: <b>Stopp</b> – weiter nur mit Absaugung.'])}
         ${step(3, 'var(--red-50)', 'var(--red)', sign('strom-trennen', 'Strom trennen'), 'Danach', [
-            '<b>Stillstand abwarten</b>, Stecker ziehen oder Akku raus.',
-            '<b>Absaugen</b> – nicht kehren, nicht abblasen.',
-            '<b>Mängel melden</b> und kennzeichnen.',
-            'Blaue Geräte &amp; Schlüssel wieder sichern, <b>Laden beenden</b>.',
+            '<b>Stillstand &amp; Abkühlung</b> abwarten, Stecker/Akku raus.',
+            '<b>Absaugen</b> – nicht kehren, nicht abblasen. <b>Müll entsorgen.</b>',
+            'Defekt? <b>Melden, sperren</b> – nicht selbst reparieren.',
+            '<b>Blau</b> &amp; Schlüssel sichern.',
+            '<b>Laden beenden</b>, Ladegeräte ausstecken, Akkus entnehmen.',
             'Zuletzt: <b>Strom, Licht, Tür</b>.'])}
     </section>
 
@@ -170,14 +172,13 @@ const sicherheit = page('Sicherheit', 'p-sicherheit', `
                 <p><b>Unfall oder Brand:</b> Eigenschutz, andere warnen, 112 rufen. Bei Brand Tür schließen, nicht abschließen.</p>
                 <p class="addr">Wilhelm-Reitzmayr-Straße 1, 86157 Augsburg · EG am Quartiersplatz</p>
             </div>
-            ${qr(SITE + '#notfall', 30)}
         </div>
         <div class="qr-card">
             ${qr(SITE + '#sicherheit', 34)}
             <div class="qr-text"><div class="label">Alles online</div><div class="t">werkstatt.<wbr>wogenau.haus</div><p>Regeln &amp; Betriebs&shy;anweisungen.</p></div>
         </div>
     </footer>
-    <div class="meta"><span>Willis Kollektiv e.V. · Stand 30.10.2026</span><span></span></div>
+    <div class="meta"><span>Willis Kollektiv e.V. · Stand 08.12.2026</span><span></span></div>
 `);
 
 fs.writeFileSync('poster/nutzungskonzept.html', konzept);

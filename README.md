@@ -59,7 +59,7 @@ node scripts/aufkleber.js qrcode index.html aufkleber.html
 ## Poster (A3)
 
 `poster/nutzungskonzept.html` und `poster/sicherheit.html` sind Druckvorlagen im Look der Website,
-mit QR-Codes auf `#konzept`, `#sicherheit`, `#notfall` und den Spenden-Pool. Neu erzeugen und als PDF
+mit QR-Codes auf `#konzept`, `#sicherheit` und den Spenden-Pool. Neu erzeugen und als PDF
 exportieren (PDFs landen im nicht versionierten Ordner `druck/`):
 
 ```bash
